@@ -44,6 +44,7 @@ Users are able to interact with their own profile page and review their past act
 * As a user, I want to be able to see my past comments.
 * As a user, I want to be able to see any interaction another user might have had on my comments.
 * As a user, I want to be able to see my list of friends.
+* As a user, I want to be able to upload an image to use as my profile picture.
 * As a user, I want to be able to see other users’ past activities.
 * As a user, I want to be able to see other users’ past comments.
 * As a user, I want to be able to accept or deny a friend request.
