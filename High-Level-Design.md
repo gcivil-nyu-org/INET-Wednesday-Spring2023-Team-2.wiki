@@ -1,5 +1,5 @@
 ## Poll Creation
-![UML Poll Creation](https://user-images.githubusercontent.com/71586096/220485656-b834ca8d-a083-4f6c-9f43-496f5cc65894.jpeg)
+![UML Poll Creation](https://user-images.githubusercontent.com/71586096/220487898-38673e49-f248-4747-9dab-ad5609ab9755.png)
 
 ## Poll Interaction
 ![UML Poll Interaction](https://user-images.githubusercontent.com/71586096/220485667-b561961d-04bb-4a14-a492-8286c008e671.jpeg)
